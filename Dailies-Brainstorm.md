@@ -1,3 +1,9 @@
+### marameida commented on 28 Jan • 
+Acompanhamento do card no ISUS referente à adequação de integração entre ISUS e o IDSaúde. #34
+Início do desenvolvimento das correções no processo de Autenticação no ISUS. #34
+Agendar com o DesignLab a análise da experiência do usuário ao acessar o MOODLE (espvirtual) através do IDSaúde. (Construção de Fluxograma)
+- Teste de mudança no design de tela (fricção na jornada do usuário).
+
 ### marameida commented on 18 Jan
 OBJETIVO PRINCIPAL: Fazer integração de todos os sistemas da ESP com o IDSaúde
 
