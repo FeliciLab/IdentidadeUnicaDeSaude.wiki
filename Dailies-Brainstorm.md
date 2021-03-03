@@ -1,8 +1,8 @@
-###Daily 26/02/21
+### Daily 26/02/21
 
-Repriorizar atividades (planning): agendada para 01/03 às 14:30;
-Atividade "esqueci minha senha" gerou novo card (necessário refinamento);
-Atenção: finalização de ajuste na integração do ISUS com IDSaúde (fase mudança de rotas)
+- Repriorizar atividades (planning): agendada para 01/03 às 14:30;
+- Atividade "esqueci minha senha" gerou novo card (necessário refinamento);
+- Atenção: finalização de ajuste na integração do ISUS com IDSaúde (fase mudança de rotas);
 
 ### marameida commented on 28 Jan • 
 Acompanhamento do card no ISUS referente à adequação de integração entre ISUS e o IDSaúde. #34
