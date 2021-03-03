@@ -1,4 +1,4 @@
-### Daily 26/02/21
+### marameida commented on 26 Fev
 
 - Repriorizar atividades (planning): agendada para 01/03 às 14:30;
 - Atividade "esqueci minha senha" gerou novo card (necessário refinamento);
