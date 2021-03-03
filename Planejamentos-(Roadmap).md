@@ -5,4 +5,4 @@
 - [ ] 3. VALIDAR SE USUÁRIO EXISTE AO TENTAR RECUPERAR SENHA (https://github.com/orgs/EscolaDeSaudePublica/projects/22#card-55790224)
 - [ ] 3. INTEGRAÇÃO Moodle COM ID SAÚDE (https://github.com/orgs/EscolaDeSaudePublica/projects/22#card-54095921)
 - [ ] 4. ADEQUAÇÃO LGPD (https://github.com/orgs/EscolaDeSaudePublica/projects/22#card-54799977)
-- [ ] 5. CAMPANHA DE IDENTIFICAÇÃO (https://github.com/orgs/EscolaDeSaudePublica/projects/22#card-54095418)
+- [ ] 5. CAMPANHA DE COMUNICAÇÃO AO USUÁRIO (https://github.com/orgs/EscolaDeSaudePublica/projects/22#card-54095418)
